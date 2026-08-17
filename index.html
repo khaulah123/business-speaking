@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-slate-50">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collins Business English - Units 8, 9, 10 & Customized Roleplays</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        emerald: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                        },
+                        amber: {
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f5f9;
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        .tab-btn.active {
+            border-bottom-color: #059669;
+            color: #059669;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="h-full flex flex-col font-sans text-slate-800 bg-slate-50 antialiased">
+
+    <!-- Header Navigation -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-emerald-600 text-white p-2.5 rounded-xl shadow-md flex items-center justify-center">
+                        <i class="fa-solid fa-graduation-cap text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-lg font-bold text-slate-900 leading-tight">Collins Business English Masterclass</h1>
+                        <p class="text-xs text-slate-500">Units 8, 9 & 10 • Professional Speaking Suite</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-center space-x-2">
+                    <span class="hidden md:inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
+                        <i class="fa-solid fa-kaaba mr-1.5"></i> Custom Business Curations
+                    </span>
+                    <button onclick="toggleGlobalAudioHelp()" class="p-2 text-slate-500 hover:text-emerald-600 rounded-lg hover:bg-slate-100 transition" title="Audio Info">
+                        <i class="fa-solid fa-volume-high text-lg"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tabs Navigation -->
+            <nav class="flex space-x-4 sm:space-x-8 overflow-x-auto custom-scrollbar -mb-px text-sm font-medium text-slate-600">
+                <button onclick="switchTab('unit8')" id="tab-unit8" class="tab-btn active border-b-2 border-transparent py-3 px-1 whitespace-nowrap flex items-center space-x-2 hover:text-emerald-600 transition">
+                    <i class="fa-solid fa-phone-slash"></i>
+                    <span>Unit 8: Complaints</span>
+                </button>
+                <button onclick="switchTab('unit9')" id="tab-unit9" class="tab-btn border-b-2 border-transparent py-3 px-1 whitespace-nowrap flex items-center space-x-2 hover:text-emerald-600 transition">
+                    <i class="fa-solid fa-users-rectangle"></i>
+                    <span>Unit 9: Meetings</span>
+                </button>
+                <button onclick="switchTab('unit10')" id="tab-unit10" class="tab-btn border-b-2 border-transparent py-3 px-1 whitespace-nowrap flex items-center space-x-2 hover:text-emerald-600 transition">
+                    <i class="fa-solid fa-handshake"></i>
+                    <span>Unit 10: Negotiations</span>
+                </button>
+                <button onclick="switchTab('curated')" id="tab-curated" class="tab-btn border-b-2 border-transparent py-3 px-1 whitespace-nowrap flex items-center space-x-2 text-emerald-700 hover:text-emerald-800 transition">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <span class="font-bold">Domain Case Studies</span>
+                </button>
+                <button onclick="switchTab('roleplay')" id="tab-roleplay" class="tab-btn border-b-2 border-transparent py-3 px-1 whitespace-nowrap flex items-center space-x-2 text-indigo-600 hover:text-indigo-800 transition">
+                    <i class="fa-solid fa-robot"></i>
+                    <span class="font-bold">AI Roleplay Studio</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+
+        <!-- ================= UNIT 8 SECTION ================= -->
+        <section id="sec-unit8" class="space-y-6">
+            <div class="bg-gradient-to-r from-emerald-800 to-teal-700 text-white p-6 sm:p-8 rounded-2xl shadow-lg relative overflow-hidden">
+                <div class="relative z-10">
+                    <span class="bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Unit 8 Module</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold mt-2">Dealing with a Complaint on the Telephone</h2>
+                    <p class="mt-2 text-emerald-100 max-w-3xl text-sm sm:text-base">
+                        Master the 6-step framework for diffusing client dissatisfaction over the phone: active listening, summarizing, expressing empathy, apologizing without making excuses, proposing solutions, and following up.
+                    </p>
+                </div>
+                <i class="fa-solid fa-headset absolute -right-6 -bottom-6 text-9xl text-white/10 pointer-events-none"></i>
+            </div>
+
+            <!-- Useful Tips Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex items-start space-x-3">
+                    <div class="bg-blue-100 text-blue-600 p-3 rounded-lg"><i class="fa-solid fa-ear-listen text-xl"></i></div>
+                    <div>
+                        <h4 class="font-bold text-slate-800 text-sm">1. Listen & Take Notes</h4>
+                        <p class="text-xs text-slate-600 mt-1">Let the caller speak fully without interruption. Write down specific details.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex items-start space-x-3">
+                    <div class="bg-amber-100 text-amber-600 p-3 rounded-lg"><i class="fa-solid fa-heart text-xl"></i></div>
+                    <div>
+                        <h4 class="font-bold text-slate-800 text-sm">2. Recap & Empathize</h4>
+                        <p class="text-xs text-slate-600 mt-1">Summarize the complaint ("In a nutshell...") and show genuine understanding.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex items-start space-x-3">
+                    <div class="bg-emerald-100 text-emerald-600 p-3 rounded-lg"><i class="fa-solid fa-check-double text-xl"></i></div>
+                    <div>
+                        <h4 class="font-bold text-slate-800 text-sm">3. Propose & Follow Up</h4>
+                        <p class="text-xs text-slate-600 mt-1">State actionable steps, set clear timelines, and maintain a calm tone.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phrase Bank with Audio -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+                <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center">
+                    <i class="fa-solid fa-list-check text-emerald-600 mr-2"></i> Key Phrases & Pronunciation
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- Regret / Empathy -->
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50">
+                        <h4 class="font-semibold text-emerald-800 text-xs uppercase tracking-wider mb-2">Showing Regret & Empathy</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"Oh dear, I'm sorry to hear that."</span>
+                                <button onclick="speakText('Oh dear, I am sorry to hear that.')" class="text-emerald-600 hover:text-emerald-800 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"I can imagine that was terrible."</span>
+                                <button onclick="speakText('I can imagine that was terrible.')" class="text-emerald-600 hover:text-emerald-800 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"That must have been dreadful."</span>
+                                <button onclick="speakText('That must have been dreadful.')" class="text-emerald-600 hover:text-emerald-800 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Finding out problems -->
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50">
+                        <h4 class="font-semibold text-emerald-800 text-xs uppercase tracking-wider mb-2">Finding Out Details</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"Could you tell me exactly what happened?"</span>
+                                <button onclick="speakText('Could you tell me exactly what happened?')" class="text-emerald-600 hover:text-emerald-800 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"Could you bear with me for 10 minutes while I get to the bottom of this?"</span>
+                                <button onclick="speakText('Could you bear with me for 10 minutes while I get to the bottom of this?')" class="text-emerald-600 hover:text-emerald-800 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"So, let me just recap. In a nutshell..."</span>
+                                <button onclick="speakText('So, let me just recap. In a nutshell...')" class="text-emerald-600 hover:text-emerald-800 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Apologizing -->
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50">
+                        <h4 class="font-semibold text-emerald-800 text-xs uppercase tracking-wider mb-2">Apologizing Without Excuses</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"I'm terribly sorry for the problems you're experiencing."</span>
+                                <button onclick="speakText('I am terribly sorry for the problems you are experiencing.')" class="text-emerald-600 hover:text-emerald-800 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"We're not going to try to pass the buck here, so we do apologize."</span>
+                                <button onclick="speakText('Were not going to try to pass the buck here, so we do apologize.')" class="text-emerald-600 hover:text-emerald-800 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Action / Solution -->
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50">
+                        <h4 class="font-semibold text-emerald-800 text-xs uppercase tracking-wider mb-2">Proposing Solution & Action</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"I propose that we offer you some sort of compensation."</span>
+                                <button onclick="speakText('I propose that we offer you some sort of compensation.')" class="text-emerald-600 hover:text-emerald-800 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"I'll make sure that it gets done by the end of the week."</span>
+                                <button onclick="speakText('I will make sure that it gets done by the end of the week.')" class="text-emerald-600 hover:text-emerald-800 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Quiz for Unit 8 -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+                <h3 class="text-lg font-bold text-slate-900 mb-2">Interactive Drill: Unit 8 Matching</h3>
+                <p class="text-xs text-slate-500 mb-4">Match the sentence opening with its correct completion.</p>
+                <div id="u8-quiz-container" class="space-y-3">
+                    <!-- Dynamic rendering in JS -->
+                </div>
+                <button onclick="checkUnit8Quiz()" class="mt-4 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">Check Answers</button>
+                <div id="u8-quiz-result" class="mt-3 hidden p-3 rounded-lg text-sm font-medium"></div>
+            </div>
+        </section>
+
+        <!-- ================= UNIT 9 SECTION ================= -->
+        <section id="sec-unit9" class="space-y-6 hidden">
+            <div class="bg-gradient-to-r from-blue-900 to-indigo-800 text-white p-6 sm:p-8 rounded-2xl shadow-lg relative overflow-hidden">
+                <div class="relative z-10">
+                    <span class="bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Unit 9 Module</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold mt-2">Running a Face-to-Face Meeting</h2>
+                    <p class="mt-2 text-indigo-100 max-w-3xl text-sm sm:text-base">
+                        Learn how to chair a structured meeting: setting agenda goals, managing time, firmly handling sidetracks or dominating speakers, soliciting contributions, and concluding with clear action points.
+                    </p>
+                </div>
+                <i class="fa-solid fa-users text-9xl text-white/10 absolute -right-6 -bottom-6 pointer-events-none"></i>
+            </div>
+
+            <!-- Useful Tips Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-indigo-600 uppercase">Step 1</span>
+                    <h4 class="font-bold text-slate-800 text-sm mt-1">Review Agenda</h4>
+                    <p class="text-xs text-slate-500 mt-1">Go through points at the start to ensure nothing is missing.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-indigo-600 uppercase">Step 2</span>
+                    <h4 class="font-bold text-slate-800 text-sm mt-1">Timekeeping</h4>
+                    <p class="text-xs text-slate-500 mt-1">Ensure participants stick to the agenda and don't stray.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-indigo-600 uppercase">Step 3</span>
+                    <h4 class="font-bold text-slate-800 text-sm mt-1">Control Flow</h4>
+                    <p class="text-xs text-slate-500 mt-1">Stop sidetracks and ensure no single person dominates.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-indigo-600 uppercase">Step 4</span>
+                    <h4 class="font-bold text-slate-800 text-sm mt-1">Summarize Decisions</h4>
+                    <p class="text-xs text-slate-500 mt-1">Wrap up each point with explicit action items and owners.</p>
+                </div>
+            </div>
+
+            <!-- Unit 9 Phrase Bank -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+                <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center">
+                    <i class="fa-solid fa-comments text-indigo-600 mr-2"></i> Chairing Language Toolkit
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50">
+                        <h4 class="font-semibold text-indigo-800 text-xs uppercase tracking-wider mb-2">Getting Started & Setting Aims</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"Thank you all for coming. Let's get down to business."</span>
+                                <button onclick="speakText('Thank you all for coming. Lets get down to business.')" class="text-indigo-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"The aim of this meeting today is to discuss..."</span>
+                                <button onclick="speakText('The aim of this meeting today is to discuss...')" class="text-indigo-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"On the agenda today are the following points..."</span>
+                                <button onclick="speakText('On the agenda today are the following points...')" class="text-indigo-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50">
+                        <h4 class="font-semibold text-indigo-800 text-xs uppercase tracking-wider mb-2">Handling Interruption / Sidetracks</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"Can I stop you there? Let's not get sidetracked."</span>
+                                <button onclick="speakText('Can I stop you there? Lets not get sidetracked.')" class="text-indigo-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"Let's not lose sight of the main objective here."</span>
+                                <button onclick="speakText('Lets not lose sight of the main objective here.')" class="text-indigo-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"Could we come back to your point in a moment?"</span>
+                                <button onclick="speakText('Could we come back to your point in a moment?')" class="text-indigo-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50">
+                        <h4 class="font-semibold text-indigo-800 text-xs uppercase tracking-wider mb-2">Asking For Input (Rising Intonation)</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"Any thoughts on this, Tariq?"</span>
+                                <button onclick="speakText('Any thoughts on this, Tariq?')" class="text-indigo-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"Do we all agree on this point?"</span>
+                                <button onclick="speakText('Do we all agree on this point?')" class="text-indigo-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50">
+                        <h4 class="font-semibold text-indigo-800 text-xs uppercase tracking-wider mb-2">Summarizing & Concluding</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"So, to sum up, we've agreed that..."</span>
+                                <button onclick="speakText('So, to sum up, we have agreed that...')" class="text-indigo-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"Great, that wraps up everything for today."</span>
+                                <button onclick="speakText('Great, that wraps up everything for today.')" class="text-indigo-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Unit 9 Fill in blanks activity -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+                <h3 class="text-lg font-bold text-slate-900 mb-2">Interactive Drill: Missing Meeting Vocabulary</h3>
+                <p class="text-xs text-slate-500 mb-4">Complete the sentences by filling in the blanks.</p>
+                <div class="space-y-3 text-sm">
+                    <div class="p-3 bg-slate-50 rounded-lg flex flex-wrap items-center gap-2">
+                        <span>1. Let's not get</span>
+                        <input id="u9-q1" type="text" class="px-2 py-1 border border-slate-300 rounded w-32 text-indigo-700 font-semibold focus:outline-none focus:ring-1 focus:ring-indigo-500" placeholder="e.g. sidetracked">
+                        <span>during this financial discussion.</span>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-lg flex flex-wrap items-center gap-2">
+                        <span>2. Shall we move</span>
+                        <input id="u9-q2" type="text" class="px-2 py-1 border border-slate-300 rounded w-28 text-indigo-700 font-semibold focus:outline-none focus:ring-1 focus:ring-indigo-500" placeholder="e.g. on">
+                        <span>to the second point on the agenda?</span>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-lg flex flex-wrap items-center gap-2">
+                        <span>3. OK, that</span>
+                        <input id="u9-q3" type="text" class="px-2 py-1 border border-slate-300 rounded w-28 text-indigo-700 font-semibold focus:outline-none focus:ring-1 focus:ring-indigo-500" placeholder="e.g. wraps">
+                        <span>up everything for today's session.</span>
+                    </div>
+                </div>
+                <button onclick="checkUnit9Quiz()" class="mt-4 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">Validate Answers</button>
+                <div id="u9-quiz-result" class="mt-3 hidden p-3 rounded-lg text-sm font-medium"></div>
+            </div>
+        </section>
+
+        <!-- ================= UNIT 10 SECTION ================= -->
+        <section id="sec-unit10" class="space-y-6 hidden">
+            <div class="bg-gradient-to-r from-amber-700 to-amber-900 text-white p-6 sm:p-8 rounded-2xl shadow-lg relative overflow-hidden">
+                <div class="relative z-10">
+                    <span class="bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Unit 10 Module</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold mt-2">Negotiating Agreement</h2>
+                    <p class="mt-2 text-amber-100 max-w-3xl text-sm sm:text-base">
+                        Understand the 7 stages of effective business negotiation: Proposals, Clarifications, Counter-proposals, Discussion, Alternatives, New Proposals, and Mutual Agreement.
+                    </p>
+                </div>
+                <i class="fa-solid fa-handshake-simple text-9xl text-white/10 absolute -right-6 -bottom-6 pointer-events-none"></i>
+            </div>
+
+            <!-- 7 Stages Graphic -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                <h3 class="text-lg font-bold text-slate-900 mb-4">The 7 Stages of Negotiation Process</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-7 gap-2 text-center text-xs font-semibold">
+                    <div class="p-3 bg-amber-50 text-amber-800 rounded-lg border border-amber-200">1. Proposal</div>
+                    <div class="p-3 bg-amber-50 text-amber-800 rounded-lg border border-amber-200">2. Clarification</div>
+                    <div class="p-3 bg-amber-50 text-amber-800 rounded-lg border border-amber-200">3. Counter-proposal</div>
+                    <div class="p-3 bg-amber-50 text-amber-800 rounded-lg border border-amber-200">4. Discussion</div>
+                    <div class="p-3 bg-amber-50 text-amber-800 rounded-lg border border-amber-200">5. Alternatives</div>
+                    <div class="p-3 bg-amber-50 text-amber-800 rounded-lg border border-amber-200">6. New Proposals</div>
+                    <div class="p-3 bg-emerald-100 text-emerald-900 rounded-lg border border-emerald-300">7. Agreement</div>
+                </div>
+            </div>
+
+            <!-- Unit 10 Phrase Bank -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+                <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center">
+                    <i class="fa-solid fa-scale-balanced text-amber-600 mr-2"></i> Negotiation Phrases
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50">
+                        <h4 class="font-semibold text-amber-800 text-xs uppercase tracking-wider mb-2">Proposing & Countering</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"We propose that you offer us a 10% discount."</span>
+                                <button onclick="speakText('We propose that you offer us a 10 percent discount.')" class="text-amber-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"Well, that's an interesting proposal, but..."</span>
+                                <button onclick="speakText('Well, thats an interesting proposal, but...')" class="text-amber-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"I don't think we could go along with that."</span>
+                                <button onclick="speakText('I dont think we could go along with that.')" class="text-amber-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50">
+                        <h4 class="font-semibold text-amber-800 text-xs uppercase tracking-wider mb-2">Exploring Alternatives & Agreeing</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"Another possibility might be to split the costs."</span>
+                                <button onclick="speakText('Another possibility might be to split the costs.')" class="text-amber-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"I take your point. I see where you're coming from."</span>
+                                <button onclick="speakText('I take your point. I see where you are coming from.')" class="text-amber-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100">
+                                <span>"Yes, I think we can live with that."</span>
+                                <button onclick="speakText('Yes, I think we can live with that.')" class="text-amber-600 p-1"><i class="fa-solid fa-volume-low"></i></button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- First Conditional Grammar Highlight -->
+            <div class="bg-amber-50 border border-amber-200 rounded-2xl p-6">
+                <h4 class="font-bold text-amber-900 text-sm flex items-center">
+                    <i class="fa-solid fa-code-commit mr-2"></i> Grammar Note: First Conditional in Bargaining
+                </h4>
+                <p class="text-xs text-amber-800 mt-1">When approaching final agreement, use First Conditional (If + Present Simple, Will + Verb):</p>
+                <div class="mt-3 space-y-2 text-xs font-mono bg-white p-3 rounded-lg border border-amber-200 text-slate-800">
+                    <p>• "If we agree on a rate of $750, your company will receive $772,000."</p>
+                    <p>• "If you include transport, then we will sign the deal today."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CURATED SCENARIOS SECTION ================= -->
+        <section id="sec-curated" class="space-y-8 hidden">
+            <!-- Header banner -->
+            <div class="bg-gradient-to-r from-emerald-900 via-teal-900 to-slate-900 text-white p-6 sm:p-8 rounded-2xl shadow-xl relative overflow-hidden">
+                <div class="relative z-10 max-w-3xl">
+                    <div class="inline-flex items-center space-x-2 bg-emerald-500/20 text-emerald-300 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-2 border border-emerald-500/30">
+                        <i class="fa-solid fa-sliders"></i> Specialized Domain Scenarios
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold">2 Distinct Role-Based Case Study Tracks</h2>
+                    <p class="mt-2 text-slate-300 text-xs sm:text-sm leading-relaxed">
+                        Select your practice track below. Each track provides unit-by-unit conversations (Units 8, 9, 10) customized exclusively for your professional domain.
+                    </p>
+                </div>
+            </div>
+
+            <!-- TRACK SWITCHER BUTTONS -->
+            <div class="flex flex-col sm:flex-row gap-4">
+                <button onclick="switchTrack('track-travel')" id="btn-track-travel" class="flex-1 p-5 rounded-2xl border-2 border-emerald-600 bg-emerald-50 text-left transition shadow-sm hover:shadow-md">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-emerald-800 uppercase tracking-wide">Student 1 Track</span>
+                        <span class="bg-emerald-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full">Travel Business</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1"><i class="fa-solid fa-kaaba text-emerald-600 mr-2"></i>Travel Agency Business</h3>
+                    <p class="text-xs text-slate-600 mt-1">Umrah packages, Arab country tours, flight complaints, team logistics, and hotel rate negotiations.</p>
+                </button>
+
+                <button onclick="switchTrack('track-academic')" id="btn-track-academic" class="flex-1 p-5 rounded-2xl border-2 border-slate-200 bg-white text-left transition shadow-sm hover:shadow-md">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-indigo-800 uppercase tracking-wide">Student 2 Track</span>
+                        <span class="bg-indigo-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full">Academic Leadership</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1"><i class="fa-solid fa-school text-indigo-600 mr-2"></i>Integrated Muslim School Principal</h3>
+                    <p class="text-xs text-slate-600 mt-1">Parent telephone complaints, academic staff alignment meetings, and edtech publisher contract bargaining.</p>
+                </button>
+            </div>
+
+            <!-- ================= TRACK 1: TRAVEL AGENCY BUSINESS ================= -->
+            <div id="track-travel-content" class="space-y-6">
+                <div class="bg-emerald-800 text-white p-4 px-6 rounded-xl flex items-center justify-between">
+                    <span class="font-bold text-sm"><i class="fa-solid fa-plane-departure mr-2"></i> Student 1 Practice: Umrah & Arab Travel Agency Business</span>
+                    <span class="text-xs bg-emerald-700 px-3 py-1 rounded-lg">Setting: Commercial Travel Operations</span>
+                </div>
+
+                <!-- Travel Unit 8: Telephone Complaint -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="bg-slate-900 text-white p-4 px-6 flex justify-between items-center">
+                        <div>
+                            <span class="text-xs font-bold text-emerald-400 uppercase tracking-wide">Travel Track • Unit 8</span>
+                            <h3 class="text-base font-bold">Scenario 1: Resolving a Upset Pilgrim's Flight & Visa Complaint</h3>
+                        </div>
+                        <button onclick="toggleDialogue('t_u8')" class="text-xs bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300">Toggle Dialogue</button>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-xs text-slate-600 mb-4 bg-emerald-50 p-3 rounded-lg border border-emerald-200">
+                            <strong>Context:</strong> Br. Tariq (MD of Al-Safwa Travel Agency) receives a telephone call from a client whose family Umrah flight was delayed in Jeddah, missing their booked high-speed train to Makkah.
+                        </p>
+
+                        <div id="dialogue-t_u8" class="space-y-4 text-sm leading-relaxed border-l-2 border-emerald-500 pl-4 my-4">
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Upset Client (Haji Farooq):</span> "Mr. Tariq, I am calling from Jeddah Airport! Our flight was delayed by 4 hours, your airport transfer driver was nowhere to be found, and we missed our Haramain Express train tickets to Makkah! My family is stranded here with elderly parents!"
+                            </div>
+                            <div class="bg-emerald-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-emerald-900">Br. Tariq (Travel Agency MD):</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Oh dear, I'm terribly sorry to hear that, Mr. Farooq."</span> Let me grab a pen. <span class="bg-yellow-200 px-1 font-semibold rounded">"Could you tell me exactly what happened"</span> after you landed in Jeddah?
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Mr. Farooq:</span> "We waited 45 minutes at gate 3, no driver showed up, so we had to pay 300 SAR for a private taxi, and our non-refundable train tickets expired!"
+                            </div>
+                            <div class="bg-emerald-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-emerald-900">Br. Tariq:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"I can imagine that was dreadful for you and your family."</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"So, let me just recap. In a nutshell"</span>, your flight arrival was delayed, the airport representative was absent, and you incurred extra taxi costs while forfeiting train tickets.
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Mr. Farooq:</span> "Exactly! What are you going to do about this?"
+                            </div>
+                            <div class="bg-emerald-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-emerald-900">Br. Tariq:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"We're not going to try to pass the buck here"</span>; our ground handler failed to re-check the updated flight radar. <span class="bg-yellow-200 px-1 font-semibold rounded">"Could you bear with me for 15 minutes"</span> while I contact our ground manager in Jeddah?
+                            </div>
+                            <div class="bg-emerald-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-emerald-900">Br. Tariq (Callback):</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"I propose that we offer you full reimbursement"</span> for your 300 SAR taxi receipt immediately, plus upgrade your Makkah hotel room to a Haram View suite. <span class="bg-yellow-200 px-1 font-semibold rounded">"I'll make sure that it gets done by the time you check in."</span> Is that acceptable to you?
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Mr. Farooq:</span> "Well, yes, that sounds very fair. Thank you for fixing this promptly."
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Travel Unit 9: Running a Meeting -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="bg-slate-900 text-white p-4 px-6 flex justify-between items-center">
+                        <div>
+                            <span class="text-xs font-bold text-emerald-400 uppercase tracking-wide">Travel Track • Unit 9</span>
+                            <h3 class="text-base font-bold">Scenario 2: Chairing a Travel Agency Staff Operations Meeting</h3>
+                        </div>
+                        <button onclick="toggleDialogue('t_u9')" class="text-xs bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300">Toggle Dialogue</button>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-xs text-slate-600 mb-4 bg-emerald-50 p-3 rounded-lg border border-emerald-200">
+                            <strong>Context:</strong> Br. Tariq chairs a weekly operations meeting with his travel agency team (Visa Officer, Tour Guide Leader, and Marketing Head) to prepare for the Ramadan Umrah peak season.
+                        </p>
+
+                        <div id="dialogue-t_u9" class="space-y-4 text-sm leading-relaxed border-l-2 border-emerald-500 pl-4 my-4">
+                            <div class="bg-emerald-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-emerald-900">Br. Tariq (Chairing):</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Everybody is here now. So, let's get started."</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"The aim of this meeting today is to"</span> coordinate our upcoming Ramadan package rollout. <span class="bg-yellow-200 px-1 font-semibold rounded">"On the agenda today are three key points:"</span> First, Nusuk visa processing times; second, hotel quota allocations; third, Cairo extension tours.
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-700">Youssef (Visa Officer):</span> "Visa approvals are currently taking 48 hours via the portal..."
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-700">Khadija (Marketing):</span> "Can we discuss the Instagram advertising budget for next summer's Jordan & Egypt tours?"
+                            </div>
+                            <div class="bg-emerald-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-emerald-900">Br. Tariq:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Can I stop you there, Khadija? Let's not get sidetracked."</span> We will cover summer marketing campaigns next Friday. <span class="bg-yellow-200 px-1 font-semibold rounded">"Let's move onto the next point: hotel quotas."</span> Youssef, <span class="bg-yellow-200 px-1 font-semibold rounded">"would you like to start?"</span>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-700">Youssef:</span> "We have secured 50 rooms at Swissôtel Makkah for the last 10 nights of Ramadan."
+                            </div>
+                            <div class="bg-emerald-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-emerald-900">Br. Tariq:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Any thoughts on this, Bilal?"</span> Do we have enough guide coverage for that group size?
+                            </div>
+                            <div class="bg-emerald-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-emerald-900">Br. Tariq (Wrap Up):</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"So, to sum up point two"</span>, Youssef will finalize room deposits by Wednesday, and Bilal will assign two additional Mutawwif guides. <span class="bg-yellow-200 px-1 font-semibold rounded">"Great! That wraps up everything for today."</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Travel Unit 10: Negotiation -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="bg-slate-900 text-white p-4 px-6 flex justify-between items-center">
+                        <div>
+                            <span class="text-xs font-bold text-emerald-400 uppercase tracking-wide">Travel Track • Unit 10</span>
+                            <h3 class="text-base font-bold">Scenario 3: Negotiating Group Hotel Rates in Makkah</h3>
+                        </div>
+                        <button onclick="toggleDialogue('t_u10')" class="text-xs bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300">Toggle Dialogue</button>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-xs text-slate-600 mb-4 bg-emerald-50 p-3 rounded-lg border border-emerald-200">
+                            <strong>Context:</strong> Br. Tariq negotiates annual group hotel allocations with Mr. Hassan, Commercial Sales Director of a 5-star Makkah hotel chain.
+                        </p>
+
+                        <div id="dialogue-t_u10" class="space-y-4 text-sm leading-relaxed border-l-2 border-emerald-500 pl-4 my-4">
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Mr. Hassan (Hotel Sales Director):</span> "Mr. Tariq, for your agency's 500 annual room-night quota, our standard seasonal rate is $320 per room per night including breakfast."
+                            </div>
+                            <div class="bg-emerald-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-emerald-900">Br. Tariq:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Well, that's an interesting proposal, but $320 is far too high"</span> for our bulk volume. <span class="bg-yellow-200 px-1 font-semibold rounded">"We propose that you offer us"</span> a flat rate of $240 per night across low and mid seasons.
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Mr. Hassan:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"I don't think we could go along with that"</span> because laundry and operational costs peak during Umrah months.
+                            </div>
+                            <div class="bg-emerald-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-emerald-900">Br. Tariq:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Another possibility might be to"</span> guarantee 700 total room nights annually in exchange for complimentary buffet dinners for all our pilgrim groups.
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Mr. Hassan:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"I take your point."</span> How about $260 per night, with free dinner vouchers included? <span class="bg-yellow-200 px-1 font-semibold rounded">"If we agree on $260, your agency will save over $40,000 annually."</span>
+                            </div>
+                            <div class="bg-emerald-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-emerald-900">Br. Tariq:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Yes, I think we can live with that."</span> Excellent. Let me draft the contract terms.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= TRACK 2: ACADEMIC / HEAD PRINCIPAL ================= -->
+            <div id="track-academic-content" class="space-y-6 hidden">
+                <div class="bg-indigo-800 text-white p-4 px-6 rounded-xl flex items-center justify-between">
+                    <span class="font-bold text-sm"><i class="fa-solid fa-graduation-cap mr-2"></i> Student 2 Practice: Academic Leadership & School Principal</span>
+                    <span class="text-xs bg-indigo-700 px-3 py-1 rounded-lg">Setting: Educational Institution</span>
+                </div>
+
+                <!-- Academic Unit 8: Telephone Complaint -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="bg-slate-900 text-white p-4 px-6 flex justify-between items-center">
+                        <div>
+                            <span class="text-xs font-bold text-indigo-400 uppercase tracking-wide">Academic Track • Unit 8</span>
+                            <h3 class="text-base font-bold">Scenario 1: Handling an Upset Parent's School Bus Complaint</h3>
+                        </div>
+                        <button onclick="toggleDialogue('a_u8')" class="text-xs bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300">Toggle Dialogue</button>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-xs text-slate-600 mb-4 bg-indigo-50 p-3 rounded-lg border border-indigo-200">
+                            <strong>Context:</strong> Dr. Amina (Head Principal of Al-Hikmah Integrated Muslim School) receives an urgent telephone call from a parent regarding morning transport delays and driver misconduct.
+                        </p>
+
+                        <div id="dialogue-a_u8" class="space-y-4 text-sm leading-relaxed border-l-2 border-indigo-500 pl-4 my-4">
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Upset Parent (Mrs. Huda):</span> "Dr. Amina, I am extremely furious! Bus Route 4 arrived 45 minutes late this morning, my third-grade child missed her Quran recitation exam, and the substitute driver was speeding!"
+                            </div>
+                            <div class="bg-indigo-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-indigo-900">Dr. Amina (Head Principal):</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Oh dear, I'm terribly sorry to hear that, Mrs. Huda."</span> Let me take notes on this right away. <span class="bg-yellow-200 px-1 font-semibold rounded">"Could you tell me exactly what happened"</span> during the bus pickup this morning?
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Mrs. Huda:</span> "The bus was scheduled for 7:15 AM but showed up at 8:00 AM without any SMS notification to parents!"
+                            </div>
+                            <div class="bg-indigo-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-indigo-900">Dr. Amina:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"I can imagine that was terrible for your daughter."</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"So, let me just recap. In a nutshell"</span>, Bus Route 4 experienced a 45-minute delay without parent notifications, causing your daughter to miss her morning exam.
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Mrs. Huda:</span> "Yes! And how will you resolve her missed exam grade?"
+                            </div>
+                            <div class="bg-indigo-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-indigo-900">Dr. Amina:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"We're not going to try to pass the buck here"</span>; our transport contractor failed to communicate the morning engine issue. <span class="bg-yellow-200 px-1 font-semibold rounded">"Could you bear with me for 20 minutes"</span> while I speak with the Head of Islamic Studies and the Transport Officer?
+                            </div>
+                            <div class="bg-indigo-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-indigo-900">Dr. Amina (Callback):</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"I propose that we arrange a private re-test session"</span> for your daughter tomorrow morning with Ustadh Ibrahim, and we have issued a formal written reprimand to the bus contractor. <span class="bg-yellow-200 px-1 font-semibold rounded">"I'll make sure that it gets done by the end of the week."</span>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Mrs. Huda:</span> "That sounds very reassuring, Dr. Amina. Thank you for taking action."
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Unit 9: Running a Meeting -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="bg-slate-900 text-white p-4 px-6 flex justify-between items-center">
+                        <div>
+                            <span class="text-xs font-bold text-indigo-400 uppercase tracking-wide">Academic Track • Unit 9</span>
+                            <h3 class="text-base font-bold">Scenario 2: Chairing an Academic Staff Alignment Meeting</h3>
+                        </div>
+                        <button onclick="toggleDialogue('a_u9')" class="text-xs bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300">Toggle Dialogue</button>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-xs text-slate-600 mb-4 bg-indigo-50 p-3 rounded-lg border border-indigo-200">
+                            <strong>Context:</strong> Dr. Amina chairs a monthly department heads meeting with the Vice Principal, Head of Science, and Head of Arabic Studies to launch the integrated STEM-Quran curriculum initiative.
+                        </p>
+
+                        <div id="dialogue-a_u9" class="space-y-4 text-sm leading-relaxed border-l-2 border-indigo-500 pl-4 my-4">
+                            <div class="bg-indigo-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-indigo-900">Dr. Amina (Chairing):</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Everybody is here now. So, let's get started."</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"The aim of this meeting today is to"</span> align on our integrated STEM and Arabic robotics curriculum for Term 2. <span class="bg-yellow-200 px-1 font-semibold rounded">"On the agenda today are the following points:"</span> First, lab equipment allocation; second, teacher training; third, mid-term assessment schedules.
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-700">Dr. Bilal (Science Head):</span> "For the robotics kits, we need 30 micro-controller sets..."
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-700">Ustadh Omar (Arabic Head):</span> "Can we discuss funding for the school library's upcoming book fair in December?"
+                            </div>
+                            <div class="bg-indigo-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-indigo-900">Dr. Amina:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Can I stop you there, Ustadh Omar? Let's not get sidetracked."</span> We can address the library book fair budget during our student affairs meeting next week. <span class="bg-yellow-200 px-1 font-semibold rounded">"Let's move onto the next point: teacher training."</span> Dr. Bilal, <span class="bg-yellow-200 px-1 font-semibold rounded">"would you like to start?"</span>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-700">Dr. Bilal:</span> "We have scheduled a 2-day workshop with the university engineering faculty next month."
+                            </div>
+                            <div class="bg-indigo-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-indigo-900">Dr. Amina:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Any thoughts on this, Sister Maryam?"</span> Will teachers require substitute coverage during those two days?
+                            </div>
+                            <div class="bg-indigo-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-indigo-900">Dr. Amina (Wrap Up):</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"So, to sum up point two"</span>, Sister Maryam will organize substitute teacher schedules while Dr. Bilal confirms workshop facilitators. <span class="bg-yellow-200 px-1 font-semibold rounded">"Great! That wraps up everything for today."</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Unit 10: Negotiation -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="bg-slate-900 text-white p-4 px-6 flex justify-between items-center">
+                        <div>
+                            <span class="text-xs font-bold text-indigo-400 uppercase tracking-wide">Academic Track • Unit 10</span>
+                            <h3 class="text-base font-bold">Scenario 3: Negotiating Educational Software & Textbook Licenses</h3>
+                        </div>
+                        <button onclick="toggleDialogue('a_u10')" class="text-xs bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300">Toggle Dialogue</button>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-xs text-slate-600 mb-4 bg-indigo-50 p-3 rounded-lg border border-indigo-200">
+                            <strong>Context:</strong> Dr. Amina negotiates school-wide e-learning software licensing fees with Mr. Richard, Sales Manager of Cambridge Global Learning Solutions.
+                        </p>
+
+                        <div id="dialogue-a_u10" class="space-y-4 text-sm leading-relaxed border-l-2 border-indigo-500 pl-4 my-4">
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Mr. Richard (EdTech Publisher Manager):</span> "Dr. Amina, for 800 student licenses across your elementary and secondary branches, our standard rate is $45 per student annually."
+                            </div>
+                            <div class="bg-indigo-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-indigo-900">Dr. Amina (Head Principal):</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Well, that's an interesting proposal, but $45 is far too high"</span> for our non-profit school budget. <span class="bg-yellow-200 px-1 font-semibold rounded">"We propose that you offer us"</span> a multi-year flat rate of $28 per student.
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Mr. Richard:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"I don't think we could go along with that"</span> low rate because cloud server infrastructure costs have increased.
+                            </div>
+                            <div class="bg-indigo-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-indigo-900">Dr. Amina:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Another possibility might be to"</span> sign a 3-year multi-school contract covering our 2 sister campus branches in neighboring cities.
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg">
+                                <span class="font-bold text-slate-800">Mr. Richard:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"I take your point."</span> If you commit all 3 campuses totaling 2,200 students, we can offer $32 per student. <span class="bg-yellow-200 px-1 font-semibold rounded">"If we agree on $32, your school system will save over $28,000 annually."</span>
+                            </div>
+                            <div class="bg-indigo-50/70 p-3 rounded-lg">
+                                <span class="font-bold text-indigo-900">Dr. Amina:</span> <span class="bg-yellow-200 px-1 font-semibold rounded">"Yes, I think we can live with that."</span> That fits perfectly into our annual ICT allocation.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= AI ROLEPLAY STUDIO ================= -->
+        <section id="sec-roleplay" class="space-y-6 hidden">
+            <div class="bg-gradient-to-r from-indigo-900 via-purple-900 to-slate-900 text-white p-6 rounded-2xl shadow-lg">
+                <div class="flex flex-col md:flex-row justify-between md:items-center gap-4">
+                    <div>
+                        <span class="bg-purple-500/30 text-purple-200 text-xs font-bold px-3 py-1 rounded-full border border-purple-400/30">AI Powered Simulator</span>
+                        <h2 class="text-2xl font-extrabold mt-1">Interactive Gemini Roleplay Partner</h2>
+                        <p class="text-slate-300 text-xs mt-1">Practice spoken/written business dialogues in your chosen domain setting (Travel Business vs. Academic Principal).</p>
+                    </div>
+                    
+                    <div class="bg-white/10 p-3 rounded-xl border border-white/10 text-xs text-slate-200">
+                        <label class="block font-semibold mb-1">Select Domain & Scenario:</label>
+                        <select id="roleplay-scenario" onchange="resetRoleplayChat()" class="bg-slate-800 text-white rounded p-1.5 border border-slate-700 text-xs focus:outline-none w-full">
+                            <optgroup label="Student 1: Travel Agency Domain">
+                                <option value="travel_u8">Travel: Handling Flight Delay Complaint (You = Travel MD)</option>
+                                <option value="travel_u9">Travel: Chairing Team Operations Meeting (You = Travel MD)</option>
+                                <option value="travel_u10">Travel: Bargaining Hotel Rates in Makkah (You = Travel MD)</option>
+                            </optgroup>
+                            <optgroup label="Student 2: Head Principal Academic Domain">
+                                <option value="academic_u8">Academic: Handling Parent Bus Complaint (You = Head Principal)</option>
+                                <option value="academic_u9">Academic: Chairing Staff STEM Meeting (You = Head Principal)</option>
+                                <option value="academic_u10">Academic: Negotiating EdTech Software Rates (You = Head Principal)</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chat Container -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm flex flex-col h-[500px]">
+                <!-- Chat Header -->
+                <div class="p-4 border-b border-slate-200 bg-slate-50 flex justify-between items-center">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-3 h-3 rounded-full bg-green-500 animate-pulse"></div>
+                        <span id="roleplay-partner-title" class="font-bold text-sm text-slate-800">Roleplay Partner (AI Simulator)</span>
+                    </div>
+                    <button onclick="resetRoleplayChat()" class="text-xs text-slate-500 hover:text-slate-800 flex items-center space-x-1">
+                        <i class="fa-solid fa-rotate-right"></i> <span>Restart Session</span>
+                    </button>
+                </div>
+
+                <!-- Chat Messages Body -->
+                <div id="chat-box" class="flex-1 p-4 overflow-y-auto space-y-3 custom-scrollbar bg-slate-50/50">
+                    <div class="bg-indigo-50 border border-indigo-100 p-3 rounded-xl text-xs text-indigo-900 max-w-lg">
+                        <i class="fa-solid fa-robot mr-1 text-indigo-600"></i>
+                        <span>Welcome! Select a scenario above and begin practicing unit expressions!</span>
+                    </div>
+                </div>
+
+                <!-- Chat Input Controls -->
+                <div class="p-3 border-t border-slate-200 bg-white">
+                    <div class="flex space-x-2">
+                        <input id="chat-input" type="text" onkeydown="if(event.key==='Enter') sendChatMessage()" placeholder="Type your response using unit phrases (e.g., 'Oh dear, I am sorry to hear that...')..." class="flex-1 border border-slate-300 rounded-xl px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        <button onclick="sendChatMessage()" id="send-btn" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-xl text-sm font-semibold transition flex items-center space-x-2">
+                            <span>Send</span>
+                            <i class="fa-solid fa-paper-plane text-xs"></i>
+                        </button>
+                    </div>
+                    <div class="mt-2 flex flex-wrap gap-2 text-xs">
+                        <span class="text-slate-400 font-medium">Quick Phrases:</span>
+                        <button onclick="insertQuickPhrase('Oh dear, I\'m sorry to hear that.')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-2 py-0.5 rounded text-[11px]">"Oh dear, I'm sorry..."</button>
+                        <button onclick="insertQuickPhrase('So, let me just recap. In a nutshell...')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-2 py-0.5 rounded text-[11px]">"So let me recap..."</button>
+                        <button onclick="insertQuickPhrase('Can I stop you there? Let\'s not get sidetracked.')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-2 py-0.5 rounded text-[11px]">"Let's not get sidetracked..."</button>
+                        <button onclick="insertQuickPhrase('Well, that\'s an interesting proposal, but...')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-2 py-0.5 rounded text-[11px]">"That's an interesting proposal..."</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-6 border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 text-center space-y-2">
+            <p>Based on <strong>Collins English for Business Speaking</strong> • Units 8, 9 & 10</p>
+            <p class="text-slate-500">Custom Business & Academic Practice Suite</p>
+        </div>
+    </footer>
+
+    <!-- Audio Helper Modal -->
+    <div id="audio-modal" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 flex items-center justify-center hidden p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl space-y-4">
+            <h3 class="text-lg font-bold text-slate-900 flex items-center">
+                <i class="fa-solid fa-volume-high text-emerald-600 mr-2"></i> Text-To-Speech Audio Feature
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Click any speaker icon (<i class="fa-solid fa-volume-low text-emerald-600"></i>) next to business expressions across the modules to hear natural Web Speech pronunciation and intonation.
+            </p>
+            <button onclick="toggleGlobalAudioHelp()" class="w-full bg-emerald-600 text-white font-semibold py-2 rounded-xl text-sm hover:bg-emerald-700">Got it!</button>
+        </div>
+    </div>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        let currentTab = 'unit8';
+        let currentTrack = 'track-travel';
+        let chatHistory = [];
+
+        // Text-To-Speech function using browser native SpeechSynthesis
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.rate = 0.9;
+                utterance.lang = 'en-US';
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert("Speech synthesis is not supported in your browser.");
+            }
+        }
+
+        function toggleGlobalAudioHelp() {
+            const modal = document.getElementById('audio-modal');
+            modal.classList.toggle('hidden');
+        }
+
+        function switchTab(tabId) {
+            currentTab = tabId;
+            ['unit8', 'unit9', 'unit10', 'curated', 'roleplay'].forEach(id => {
+                const btn = document.getElementById(`tab-${id}`);
+                const sec = document.getElementById(`sec-${id}`);
+                if (id === tabId) {
+                    btn.classList.add('active');
+                    sec.classList.remove('hidden');
+                } else {
+                    btn.classList.remove('active');
+                    sec.classList.add('hidden');
+                }
+            });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function switchTrack(trackId) {
+            currentTrack = trackId;
+            const btnTravel = document.getElementById('btn-track-travel');
+            const btnAcademic = document.getElementById('btn-track-academic');
+            const contentTravel = document.getElementById('track-travel-content');
+            const contentAcademic = document.getElementById('track-academic-content');
+
+            if (trackId === 'track-travel') {
+                btnTravel.className = "flex-1 p-5 rounded-2xl border-2 border-emerald-600 bg-emerald-50 text-left transition shadow-sm hover:shadow-md";
+                btnAcademic.className = "flex-1 p-5 rounded-2xl border-2 border-slate-200 bg-white text-left transition shadow-sm hover:shadow-md";
+                contentTravel.classList.remove('hidden');
+                contentAcademic.classList.add('hidden');
+            } else {
+                btnAcademic.className = "flex-1 p-5 rounded-2xl border-2 border-indigo-600 bg-indigo-50 text-left transition shadow-sm hover:shadow-md";
+                btnTravel.className = "flex-1 p-5 rounded-2xl border-2 border-slate-200 bg-white text-left transition shadow-sm hover:shadow-md";
+                contentAcademic.classList.remove('hidden');
+                contentTravel.classList.add('hidden');
+            }
+        }
+
+        const u8QuizData = [
+            { id: 1, left: "1. Could you bear with me for 10 minutes...", options: ["while I get to the bottom of what went wrong?", "for our part in this.", "exact details."], correct: 0 },
+            { id: 2, left: "2. I do apologize...", options: ["exactly what happened?", "for our part in this.", "dreadful."], correct: 1 },
+            { id: 3, left: "3. I can imagine that...", options: ["was dreadful.", "to sum up.", "by the end of the week."], correct: 0 },
+            { id: 4, left: "4. I'll make sure that it gets done...", options: ["while I call back.", "by the end of the week.", "for our part."], correct: 1 }
+        ];
+
+        function renderUnit8Quiz() {
+            const container = document.getElementById('u8-quiz-container');
+            container.innerHTML = u8QuizData.map(q => `
+                <div class="p-3 bg-slate-50 rounded-lg flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 border border-slate-100">
+                    <span class="text-sm font-medium text-slate-800">${q.left}</span>
+                    <select id="u8-q-select-${q.id}" class="text-xs p-2 border border-slate-300 rounded bg-white text-slate-700 focus:outline-none">
+                        <option value="">-- Choose completion --</option>
+                        ${q.options.map((opt, idx) => `<option value="${idx}">${opt}</option>`).join('')}
+                    </select>
+                </div>
+            `).join('');
+        }
+
+        function checkUnit8Quiz() {
+            let correct = 0;
+            u8QuizData.forEach(q => {
+                const sel = document.getElementById(`u8-q-select-${q.id}`);
+                if (parseInt(sel.value) === q.correct) correct++;
+            });
+            const res = document.getElementById('u8-quiz-result');
+            res.classList.remove('hidden');
+            if (correct === u8QuizData.length) {
+                res.className = "mt-3 p-3 rounded-lg text-sm font-medium bg-emerald-100 text-emerald-800 border border-emerald-300";
+                res.innerHTML = `<i class="fa-solid fa-circle-check mr-1"></i> Excellent! All ${correct}/${u8QuizData.length} answers are correct!`;
+            } else {
+                res.className = "mt-3 p-3 rounded-lg text-sm font-medium bg-amber-100 text-amber-800 border border-amber-300";
+                res.innerHTML = `<i class="fa-solid fa-triangle-exclamation mr-1"></i> You got ${correct}/${u8QuizData.length} correct. Try reviewing the phrases above!`;
+            }
+        }
+
+        function checkUnit9Quiz() {
+            const q1 = document.getElementById('u9-q1').value.trim().toLowerCase();
+            const q2 = document.getElementById('u9-q2').value.trim().toLowerCase();
+            const q3 = document.getElementById('u9-q3').value.trim().toLowerCase();
+
+            let score = 0;
+            if (q1 === 'sidetracked') score++;
+            if (q2 === 'on') score++;
+            if (q3 === 'wraps') score++;
+
+            const res = document.getElementById('u9-quiz-result');
+            res.classList.remove('hidden');
+            if (score === 3) {
+                res.className = "mt-3 p-3 rounded-lg text-sm font-medium bg-emerald-100 text-emerald-800 border border-emerald-300";
+                res.innerHTML = `<i class="fa-solid fa-circle-check mr-1"></i> Perfect! "sidetracked", "on", and "wraps" are all correct.`;
+            } else {
+                res.className = "mt-3 p-3 rounded-lg text-sm font-medium bg-amber-100 text-amber-800 border border-amber-300";
+                res.innerHTML = `<i class="fa-solid fa-circle-info mr-1"></i> Score: ${score}/3. Key answers: 1) sidetracked, 2) on, 3) wraps.`;
+            }
+        }
+
+        function toggleDialogue(id) {
+            const el = document.getElementById(`dialogue-${id}`);
+            if (el) el.classList.toggle('hidden');
+        }
+
+        function insertQuickPhrase(phrase) {
+            const input = document.getElementById('chat-input');
+            input.value = phrase;
+            input.focus();
+        }
+
+        function resetRoleplayChat() {
+            const chatBox = document.getElementById('chat-box');
+            const scenario = document.getElementById('roleplay-scenario').value;
+            chatHistory = [];
+
+            let initialText = "";
+            if (scenario === 'travel_u8') {
+                initialText = "Hello Tariq! I am calling from Jeddah Airport in severe distress! Our flight was delayed 4 hours, your transfer driver wasn't at the gate, and we missed our high-speed train tickets to Makkah!";
+            } else if (scenario === 'travel_u9') {
+                initialText = "Good morning Mr. Tariq! The travel agency team is assembled. We are waiting for you to chair our Ramadan operations meeting.";
+            } else if (scenario === 'travel_u10') {
+                initialText = "Mr. Tariq, thank you for meeting me. For your travel agency's 500 annual room-night quota in Makkah, our standard hotel rate is $320 per night. What is your reaction?";
+            } else if (scenario === 'academic_u8') {
+                initialText = "Dr. Amina! I am calling as an extremely angry parent! School Bus Route 4 arrived 45 minutes late, my daughter missed her Quran exam, and the driver was speeding!";
+            } else if (scenario === 'academic_u9') {
+                initialText = "Assalamu Alaikum Dr. Amina! All department heads are present. We are ready for you to chair the STEM curriculum alignment meeting.";
+            } else if (scenario === 'academic_u10') {
+                initialText = "Good morning Dr. Amina. For your 800 student licenses for our e-learning platform, our annual rate is $45 per student. What are your thoughts?";
+            }
+
+            chatBox.innerHTML = `
+                <div class="bg-indigo-50 border border-indigo-100 p-3 rounded-xl text-xs text-indigo-900 max-w-lg mb-2">
+                    <i class="fa-solid fa-info-circle mr-1"></i>
+                    Roleplay Session Initialized! Respond using target formal expressions from Units 8, 9, or 10.
+                </div>
+                <div class="bg-white border border-slate-200 p-3 rounded-xl text-xs text-slate-800 max-w-lg shadow-sm">
+                    <span class="font-bold text-indigo-700 block mb-1"><i class="fa-solid fa-user-tie mr-1"></i> AI Partner:</span>
+                    ${initialText}
+                </div>
+            `;
+            chatHistory.push({ role: 'user', parts: [{ text: `System context: You are roleplaying in scenario '${scenario}'. Initial AI greeting: ${initialText}` }] });
+            chatHistory.push({ role: 'model', parts: [{ text: initialText }] });
+        }
+
+        async function sendChatMessage() {
+            const input = document.getElementById('chat-input');
+            const userMsg = input.value.trim();
+            if (!userMsg) return;
+
+            const chatBox = document.getElementById('chat-box');
+            
+            // Render User Message
+            chatBox.innerHTML += `
+                <div class="bg-emerald-600 text-white p-3 rounded-xl text-xs max-w-lg ml-auto shadow-sm">
+                    <span class="font-bold text-emerald-200 block mb-1"><i class="fa-solid fa-user mr-1"></i> You:</span>
+                    ${userMsg}
+                </div>
+            `;
+            input.value = '';
+            chatBox.scrollTop = chatBox.scrollHeight;
+
+            // Render Loading Indicator
+            const loadingId = 'loading-' + Date.now();
+            chatBox.innerHTML += `
+                <div id="${loadingId}" class="bg-slate-200 text-slate-600 p-2.5 rounded-xl text-xs max-w-xs flex items-center space-x-2">
+                    <i class="fa-solid fa-circle-notch fa-spin text-indigo-600"></i>
+                    <span>Evaluating phrase usage & generating AI reply...</span>
+                </div>
+            `;
+            chatBox.scrollTop = chatBox.scrollHeight;
+
+            const scenario = document.getElementById('roleplay-scenario').value;
+            const systemPrompt = `You are an interactive Business English speaking partner evaluating a user practicing Collins Business English Speaking (Units 8, 9, 10).
+Scenario setting: '${scenario}'.
+Rules:
+1. Stay strictly in character for the roleplay scenario.
+2. Provide a realistic 2-3 sentence response.
+3. At the end, add a short feedback bracket [Phrase Feedback: ...] praising them if they used formal target unit phrases (e.g. 'Oh dear, I'm sorry to hear that', 'So let me recap', 'Can I stop you there', 'Well that's an interesting proposal but', 'If we agree... will...'). Keep total message under 90 words.`;
+
+            chatHistory.push({ role: 'user', parts: [{ text: userMsg }] });
+
+            try {
+                const apiKey = "";
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+                const payload = {
+                    contents: chatHistory,
+                    systemInstruction: { parts: [{ text: systemPrompt }] }
+                };
+
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                const data = await response.json();
+                const loader = document.getElementById(loadingId);
+                if (loader) loader.remove();
+
+                if (data.candidates && data.candidates[0]?.content?.parts?.[0]?.text) {
+                    const aiReply = data.candidates[0].content.parts[0].text;
+                    chatHistory.push({ role: 'model', parts: [{ text: aiReply }] });
+
+                    chatBox.innerHTML += `
+                        <div class="bg-white border border-slate-200 p-3 rounded-xl text-xs text-slate-800 max-w-lg shadow-sm">
+                            <span class="font-bold text-indigo-700 block mb-1"><i class="fa-solid fa-robot mr-1"></i> AI Partner:</span>
+                            ${aiReply.replace(/\n/g, '<br>')}
+                        </div>
+                    `;
+                } else {
+                    chatBox.innerHTML += `
+                        <div class="bg-red-50 text-red-600 p-2.5 rounded-xl text-xs max-w-xs">
+                            Unable to retrieve response from AI service.
+                        </div>
+                    `;
+                }
+            } catch (err) {
+                const loader = document.getElementById(loadingId);
+                if (loader) loader.remove();
+                chatBox.innerHTML += `
+                    <div class="bg-red-50 text-red-600 p-2.5 rounded-xl text-xs max-w-xs">
+                        Error connecting to AI roleplay service.
+                    </div>
+                `;
+            }
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        window.onload = function() {
+            renderUnit8Quiz();
+            resetRoleplayChat();
+        };
+    </script>
+</body>
+</html>
